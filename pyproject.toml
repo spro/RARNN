@@ -1,0 +1,28 @@
+[project]
+name = "rarnn"
+version = "0.1.0"
+description = "Recursive application of recurrent neural networks, for parsing nested intents"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sean Robertson" }]
+requires-python = ">=3.11"
+dependencies = [
+    "model2vec>=0.13.0",
+    "nalgene",
+ "numpy",
+ "torch>=2.6",
+]
+
+[project.scripts]
+rarnn = "rarnn.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv.sources]
+nalgene = { path = "../nalgene", editable = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
