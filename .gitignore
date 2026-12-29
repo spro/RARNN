@@ -1,4 +1,9 @@
 *.swp
 *.pt
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+dist/
 node_modules
 .ipynb_checkpoints
